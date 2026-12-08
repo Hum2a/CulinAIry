@@ -1,3 +1,7 @@
+# Client (Create React App)
+
+This folder is the CulinAIry web UI. Setup, environment variables, and how it talks to the API are documented in the [repository README](../README.md) and [docs/development.md](../docs/development.md). The notes below are the stock Create React App script reference.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

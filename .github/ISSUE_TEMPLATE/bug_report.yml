@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in CulinAIry does not work as described.
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please do not paste API keys, Firebase config, or service-account JSON.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: What you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - Recipe generation (client)
+        - Meal planner
+        - Login or saved recipes
+        - API server
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the client and server
+        2. Open the home page
+        3. Submit ingredients
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Node version, browser, and whether you are running locally or against a hosted API.
+      placeholder: Node 20, Firefox, local client and local server
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant console or server output, with secrets removed.
+      render: text

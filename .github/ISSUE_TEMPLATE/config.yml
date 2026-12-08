@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and setup help
+    url: https://github.com/Hum2a/CulinAIry/blob/master/SUPPORT.md
+    about: Read SUPPORT.md before opening an issue for how to run the app.
